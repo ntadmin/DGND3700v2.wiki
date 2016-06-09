@@ -1,4 +1,4 @@
-Sometimes a perfectly normal firmware upgrade bricks the router. The upgrade doesn't complete and when you power cycle the machine it just turns the red light on, and nothing else happens. With thanks to [mvmhk](http://forums.whirlpool.net.au/user/124725) [on the whirlppolau forum](http://forums.whirlpool.net.au/archive/2300410), this can often (but no guarantees) be resolved as follows:
+Sometimes a perfectly normal firmware upgrade bricks the router. The upgrade doesn't complete and when you power cycle the machine it just turns the red light on, and nothing else happens. With thanks to [mvmhk](http://forums.whirlpool.net.au/user/124725) [on the whirlpool.net.au forum](http://forums.whirlpool.net.au/archive/2300410), this can often (but no guarantees) be resolved as follows:
 
 1. Get a PC with an ethernet connection.
 2. Put a copy of the router the firmware you know works on that PC.

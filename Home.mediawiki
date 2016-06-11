@@ -1,7 +1,8 @@
 Welcome to the DGND3700v2 wiki!
 
 * [[Project Overview]]
+* [[Ready to install versions]]
 * [[Release Plans]]
 * [[Tech info on the DG3700v2]]
-* [[Ready to install versions]]
+* [[Version Numbering]]
 * [[Oooops I've bricked the router]]

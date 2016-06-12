@@ -5,6 +5,9 @@ This page contains a collection of information about the device.
 
 ## More things we know about it ##
 
+### Odd behaviours
+* A lot of the filesystem is write only by default. Attempting to open or write to files in that FS is obviously daft. More importantly, doing this seems to result in odd behaviour of the programme or script which attempts to do this. Like dying with no trace.
+
 ### Boot sequence calls of rc_xxxxx 'scripts' ###
 This has been extracted from the boot sequence logged on the openWRT page (see above for the link).
 

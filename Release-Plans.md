@@ -1,7 +1,7 @@
 # Latest release
 Feature set in this section with respect to the Netgear firmware.
 
-## Beta 1 (NEWT16B)
+## Beta 1 (NEWT16B) ([here](https://github.com/ntadmin/DGND3700v2/releases/tag/NEWT16B))
 * DNS, DHCP running
 * ADSL configurable and starting first time
 * DDNS working with DNS-O-Matic

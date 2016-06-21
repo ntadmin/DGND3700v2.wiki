@@ -11,11 +11,15 @@ Feature set in this section with respect to the Netgear firmware.
 ## Beta NEWT16B2
 * Port Forwarding to go to user specified port on the internal server
 * Ad blocking working and user controllable (on/off)
-* busybox replaced by latest verison
-* Some packages replaced by most recent versions
 
-## Release NEWT16R2
-* Proven stable version of Beta 2
+## Beta NEWT16B3
+* busybox replaced by latest verison (assuming this is possible, it may not be)
+* Some packages replaced by most recent versions
+* Ad blocking to not rely on unavailable IP numbers (slow)
+* Ad blocking user controlable (on/off)
+
+## Release NEWT16R2/3
+* Proven stable version of Beta 2 or 3
 * possibly other things as they are added and stable during the testing of Beta 2
 
 However, as per the overall plan, if we can switch to getting openWRT working on it, we will do!

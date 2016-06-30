@@ -2,12 +2,11 @@
 Feature set in this section with respect to the Netgear firmware.
 
 ## Beta NEWT16B ([here](https://github.com/ntadmin/DGND3700v2/releases/tag/NEWT16B))
-* DNS, DHCP running
+* DNS, DHCP running (including address reservation)
 * ADSL configurable and starting first time
 * DDNS working with DNS-O-Matic
 * Adblocking
 * Port forwarding now allows port change as part of the forward
-* DHCP address reservation now working
 
 # Roadmap
 * ssh login (drop bear)

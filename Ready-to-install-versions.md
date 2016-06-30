@@ -1,1 +1,3 @@
-At present, there are no ready to install versions. If you check out the issues you'll see why. However, as soon as the initial targets are met (see [here](https://github.com/ntadmin/DGND3700v2/wiki/Project-Overview)) and stable on my home router, I will put the image file up for download and the links will appear on this page.
+Complete release history information is given in [Release plans].
+
+Latest releases from [Release page](https://github.com/ntadmin/DGND3700v2/releases)

@@ -7,6 +7,7 @@ This page contains a collection of information about the device.
 
 ### Odd behaviours
 * A lot of the filesystem is write only by default. Attempting to open or write to files in that FS is obviously daft. More importantly, doing this seems to result in odd behaviour of the programme or script which attempts to do this. Like dying with no trace.
+* The /usr/sbin/login code (within busybox) is altered to read the plaintext /etc/htpasswd to provide username and password lists. One might feel that, whilst this makes is simple to have the same single user for both the web pages and the telnet login, this is a bit unusual.
 
 ### Boot sequence calls of rc_xxxxx 'scripts' ###
 This has been extracted from the boot sequence logged on the openWRT page (see above for the link).

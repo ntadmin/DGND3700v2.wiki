@@ -9,11 +9,13 @@ Feature set in this section with respect to the Netgear firmware.
 * Port forwarding now allows port change as part of the forward
 
 # Roadmap
+* Busybox commands added: uuencode, uudecode, chpasswd (done)
 * Improved adblocking list and processing speed (done)
-* ssh login (drop bear)
-* busybox replaced by latest verison (assuming this is possible, it may not be)
+* ssh login (dropbear, done)
+* sync web access password int /etc/passwd to give user login control for ssh and web pages
 * Other packages replaced by most recent versions
 * Enough use to call it stable
+* I would like to move busybox to the latest version. But see the notes on that issue.
 
 
 However, as per the overall plan, if we can switch to getting openWRT working on it, we will do!

@@ -10,10 +10,6 @@ Feature set in this section with respect to the Netgear firmware.
 * Ssh access to the router (no need to enable telnet)
 
 # Roadmap
-* Busybox commands added: uuencode, uudecode, chpasswd (done)
-* Improved adblocking list and processing speed (done)
-* ssh login (dropbear, done)
-* sync web access password int /etc/passwd to give user login control for ssh and web pages
 * Other packages replaced by most recent versions
 * Enough use to call it stable
 * I would like to move busybox to the latest version. But see the notes on that issue.

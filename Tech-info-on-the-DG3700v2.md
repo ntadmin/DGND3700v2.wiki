@@ -7,9 +7,9 @@ This page contains a collection of information about the device.
 
 ### Memory layout in the Netgear image
 
-`Par File : DGND3700v2.par`
-`Out File : DGND3700v2.bin`
-`---------------------------------------`
+    Par File : DGND3700v2.par
+    Out File : DGND3700v2.bin
+    ---------------------------------------
         `type: 1`
         `name: dgnd3700v2_boot.bin`
         `addr: 0`
@@ -19,8 +19,8 @@ This page contains a collection of information about the device.
         `group id: -1`
         `cksum: 0`
         `ver:`
-`---------------------------------------`
-`---------------------------------------`
+    ---------------------------------------
+    ---------------------------------------
         `type: 1`
         `name: rootfs.img`
         `addr: 80000`
@@ -30,8 +30,8 @@ This page contains a collection of information about the device.
         `group id: -1`
         `cksum: 0`
         `ver:`
-`---------------------------------------`
-`---------------------------------------`
+    ---------------------------------------
+    ---------------------------------------
         `type: 1`
         `name: langpkg_DEU.img`
         `addr: 1b40000`
@@ -41,8 +41,8 @@ This page contains a collection of information about the device.
         `group id: -1`
         `cksum: 0`
         `ver:`
-`---------------------------------------`
-`---------------------------------------`
+    ---------------------------------------
+    ---------------------------------------
         `type: 1`
         `name: langpkg_PTB.img`
         `addr: 1b80000`
@@ -63,8 +63,8 @@ This page contains a collection of information about the device.
         `group id: -1`
         `cksum: 0`
         `ver:`
-`---------------------------------------`
-`---------------------------------------`
+    ---------------------------------------
+    ---------------------------------------
         `type: 1`
         `name: langpkg_CHS.img`
         `addr: 1c00000`
@@ -74,8 +74,8 @@ This page contains a collection of information about the device.
         `group id: -1`
         `cksum: 0`
         `ver:`
-`---------------------------------------`
-`---------------------------------------`
+---------------------------------------
+---------------------------------------
         `type: 1`
         `name: langpkg_ENU.img`
         `addr: 1c40000`
@@ -85,8 +85,8 @@ This page contains a collection of information about the device.
         `group id: -1`
         `cksum: 0`
         `ver:`
-`---------------------------------------`
-`---------------------------------------`
+    ---------------------------------------
+    ---------------------------------------
         `type: 1`
         `name: scSign`
         `addr: 1c80000`
@@ -96,8 +96,8 @@ This page contains a collection of information about the device.
         `group id: -1`
         `cksum: 0`
         `ver:`
-`---------------------------------------`
-`---------------------------------------`
+    ---------------------------------------
+    ---------------------------------------
         `type: 1`
         `name: empty.img`
         `addr: 1d00000`
@@ -107,8 +107,8 @@ This page contains a collection of information about the device.
         `group id: -1`
         `cksum: 0`
         `ver:`
-`---------------------------------------`
-`---------------------------------------`
+    ---------------------------------------
+    ---------------------------------------
         `type: 1`
         `name: empty.img`
         `addr: 1dc0000`
@@ -118,8 +118,8 @@ This page contains a collection of information about the device.
         `group id: -1`
         `cksum: 0`
         `ver:`
-`---------------------------------------`
-`---------------------------------------`
+    ---------------------------------------
+    ---------------------------------------
         `type: 1`
         `name: empty.img`
         `addr: 1ec0000`
@@ -129,13 +129,14 @@ This page contains a collection of information about the device.
         `group id: -1`
         `cksum: 0`
         `ver:`
-`---------------------------------------`
-`PID info :`
-        `PID file DGND3700v2.pid's first location is 0x3fff, second location is 0x0`
-`---------------------------------------`
-`Size info :`
-        `Target file default size is 0x1f00000.`
-`---------------------------------------`
+    ---------------------------------------
+    PID info :
+        PID file DGND3700v2.pid's first location is 0x3fff, second location is 0x0
+    ---------------------------------------`
+    Size info :
+        Target file default size is 0x1f00000.
+    ---------------------------------------
+
 
 `name dgnd3700v2_boot.bin`
 `offset 0`

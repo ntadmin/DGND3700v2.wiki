@@ -256,8 +256,9 @@ And `cat /proc/mtd` gives:
     mtd11: 00040000 00004000 "language_CHS"
     mtd12: 00040000 00004000 "language_ENU"
     mtd13: 00040000 00004000 "language_dev"
-   
 
+The device has 32M Flash (200 0000 Hex), 64M RAM (400 0000 Hex).
+If you add all those sizes up, you get 3ac4000 ()
 
 ### Odd behaviours
 * A lot of the filesystem is write only by default. Attempting to open or write to files in that FS is obviously daft. More importantly, early on when developing it seemed that doing this seems to result in odd behaviour of the programme or script which attempts to do this. Like dying with no trace. However, no recent signs of this, so it may be other issues.

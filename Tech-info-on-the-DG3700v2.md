@@ -227,6 +227,18 @@ This page contains a collection of information about the device.
     LocateFile:empty.img
     LocateFile:empty.img
 
+And the Netgear `/etc/fstab`:
+
+    mtd:factory        /config/factory         jffs2   defaults     0       0
+    mtd:scnvram        /config/nvram           jffs2   defaults     0       0
+    mtd:language_ENU   /config/language_ENU    jffs2   defaults     0       0
+    mtd:language_CHS   /config/language_CHS    jffs2   defaults     0       0
+    mtd:language_RUS   /config/language_RUS    jffs2   defaults     0       0
+    mtd:language_PTB   /config/language_PTB    jffs2   defaults     0       0
+    mtd:language_DEU   /config/language_DEU    jffs2   defaults     0       0
+    mtd:xxx            /config/xxx             jffs2   defaults     0       0
+    mtd:smt            /mnt/smt                jffs2   defaults     0       0
+
 
 ### Odd behaviours
 * A lot of the filesystem is write only by default. Attempting to open or write to files in that FS is obviously daft. More importantly, early on when developing it seemed that doing this seems to result in odd behaviour of the programme or script which attempts to do this. Like dying with no trace. However, no recent signs of this, so it may be other issues.

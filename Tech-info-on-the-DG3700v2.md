@@ -52,8 +52,8 @@ This page contains a collection of information about the device.
         `group id: -1`
         `cksum: 0`
         `ver:`
-`---------------------------------------`
-`---------------------------------------`
+    ---------------------------------------`
+    ---------------------------------------`
         `type: 1`
         `name: langpkg_RUS.img`
         `addr: 1bc0000`
@@ -74,8 +74,8 @@ This page contains a collection of information about the device.
         `group id: -1`
         `cksum: 0`
         `ver:`
----------------------------------------
----------------------------------------
+    ---------------------------------------
+    ---------------------------------------
         `type: 1`
         `name: langpkg_ENU.img`
         `addr: 1c40000`
@@ -137,19 +137,17 @@ This page contains a collection of information about the device.
         Target file default size is 0x1f00000.
     ---------------------------------------
 
+    name dgnd3700v2_boot.bin
+    offset 0
+    length 80000
+    l_size 0
+    type 1
 
-`name dgnd3700v2_boot.bin`
-`offset 0`
-`length 80000`
-`l_size 0`
-`type 1`
-
-
-`name rootfs.img`
-`offset 80000`
-`length 16ec000`
-`l_size 0`
-`type 1`
+    name rootfs.img
+    offset 80000
+    length 16ec000
+    l_size 0
+    type 1
 
 
 `name langpkg_DEU.img`

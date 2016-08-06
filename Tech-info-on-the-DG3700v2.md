@@ -241,7 +241,7 @@ And the Netgear `/etc/fstab`:
 
 And `cat /proc/mtd` gives:
 
- dev:    size   erasesize  name
+    dev:    size   erasesize  name
     mtd0: 01ac0000 00004000 "rootfs"
     mtd1: 00004000 00004000 "nvram"
     mtd2: 00040000 00004000 "language_DEU"    

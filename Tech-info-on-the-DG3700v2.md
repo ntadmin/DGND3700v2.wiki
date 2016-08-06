@@ -239,6 +239,25 @@ And the Netgear `/etc/fstab`:
     mtd:xxx            /config/xxx             jffs2   defaults     0       0
     mtd:smt            /mnt/smt                jffs2   defaults     0       0
 
+And `cat /proc/mtd` gives:
+
+ dev:    size   erasesize  name
+    mtd0: 01ac0000 00004000 "rootfs"
+    mtd1: 00004000 00004000 "nvram"
+    mtd2: 00040000 00004000 "language_DEU"    
+    mtd3: 00100000 00004000 "scnvram"
+    mtd4: 00040000 00004000 "factory"
+    mtd5: 01c40000 00004000 "upgrade"
+    mtd6: 00040000 00004000 "flag"
+    mtd7: 00040000 00004000 "pcbasn"
+    mtd8: 00080000 00004000 "xxx"
+    mtd9: 00040000 00004000 "language_PTB"
+    mtd10: 00040000 00004000 "language_RUS"
+    mtd11: 00040000 00004000 "language_CHS"
+    mtd12: 00040000 00004000 "language_ENU"
+    mtd13: 00040000 00004000 "language_dev"
+   
+
 
 ### Odd behaviours
 * A lot of the filesystem is write only by default. Attempting to open or write to files in that FS is obviously daft. More importantly, early on when developing it seemed that doing this seems to result in odd behaviour of the programme or script which attempts to do this. Like dying with no trace. However, no recent signs of this, so it may be other issues.

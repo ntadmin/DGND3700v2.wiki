@@ -5,6 +5,240 @@ This page contains a collection of information about the device.
 
 ## More things we know about it ##
 
+### Memory layout in the Netgear image
+
+`Par File : DGND3700v2.par`
+`Out File : DGND3700v2.bin`
+`---------------------------------------`
+        `type: 1`
+        `name: dgnd3700v2_boot.bin`
+        `addr: 0`
+        `leng: 80000`
+        `limit: 0`
+        `pad: 2`
+        `group id: -1`
+        `cksum: 0`
+        `ver:`
+`---------------------------------------`
+`---------------------------------------`
+        `type: 1`
+        `name: rootfs.img`
+        `addr: 80000`
+        `leng: 16ec000`
+        `limit: 0`
+        `pad: 2`
+        `group id: -1`
+        `cksum: 0`
+        `ver:`
+`---------------------------------------`
+`---------------------------------------`
+        `type: 1`
+        `name: langpkg_DEU.img`
+        `addr: 1b40000`
+        `leng: 1c000`
+        `limit: 0`
+        `pad: 2`
+        `group id: -1`
+        `cksum: 0`
+        `ver:`
+`---------------------------------------`
+`---------------------------------------`
+        `type: 1`
+        `name: langpkg_PTB.img`
+        `addr: 1b80000`
+        `leng: 1c000`
+        `limit: 0`
+        `pad: 2`
+        `group id: -1`
+        `cksum: 0`
+        `ver:`
+`---------------------------------------`
+`---------------------------------------`
+        `type: 1`
+        `name: langpkg_RUS.img`
+        `addr: 1bc0000`
+        `leng: 20000`
+        `limit: 0`
+        `pad: 2`
+        `group id: -1`
+        `cksum: 0`
+        `ver:`
+`---------------------------------------`
+`---------------------------------------`
+        `type: 1`
+        `name: langpkg_CHS.img`
+        `addr: 1c00000`
+        `leng: 1c000`
+        `limit: 0`
+        `pad: 2`
+        `group id: -1`
+        `cksum: 0`
+        `ver:`
+`---------------------------------------`
+`---------------------------------------`
+        `type: 1`
+        `name: langpkg_ENU.img`
+        `addr: 1c40000`
+        `leng: 18000`
+        `limit: 0`
+        `pad: 2`
+        `group id: -1`
+        `cksum: 0`
+        `ver:`
+`---------------------------------------`
+`---------------------------------------`
+        `type: 1`
+        `name: scSign`
+        `addr: 1c80000`
+        `leng: 7`
+        `limit: 0`
+        `pad: 2`
+        `group id: -1`
+        `cksum: 0`
+        `ver:`
+`---------------------------------------`
+`---------------------------------------`
+        `type: 1`
+        `name: empty.img`
+        `addr: 1d00000`
+        `leng: 4000`
+        `limit: 0`
+        `pad: 2`
+        `group id: -1`
+        `cksum: 0`
+        `ver:`
+`---------------------------------------`
+`---------------------------------------`
+        `type: 1`
+        `name: empty.img`
+        `addr: 1dc0000`
+        `leng: 4000`
+        `limit: 0`
+        `pad: 2`
+        `group id: -1`
+        `cksum: 0`
+        `ver:`
+`---------------------------------------`
+`---------------------------------------`
+        `type: 1`
+        `name: empty.img`
+        `addr: 1ec0000`
+        `leng: 4000`
+        `limit: 0`
+        `pad: 2`
+        `group id: -1`
+        `cksum: 0`
+        `ver:`
+`---------------------------------------`
+`PID info :`
+        `PID file DGND3700v2.pid's first location is 0x3fff, second location is 0x0`
+`---------------------------------------`
+`Size info :`
+        `Target file default size is 0x1f00000.`
+`---------------------------------------`
+
+`name dgnd3700v2_boot.bin`
+`offset 0`
+`length 80000`
+`l_size 0`
+`type 1`
+
+
+`name rootfs.img`
+`offset 80000`
+`length 16ec000`
+`l_size 0`
+`type 1`
+
+
+`name langpkg_DEU.img`
+`offset 1b40000`
+`length 1c000`
+`l_size 0`
+`type 1`
+
+
+`name langpkg_PTB.img`
+`offset 1b80000`
+`length 1c000`
+`l_size 0`
+`type 1`
+
+
+`name langpkg_RUS.img`
+`offset 1bc0000`
+`length 20000`
+`l_size 0`
+`type 1`
+
+
+`name langpkg_CHS.img`
+`offset 1c00000`
+`length 1c000`
+`l_size 0`
+`type 1`
+
+
+`name langpkg_ENU.img`
+`offset 1c40000`
+`length 18000`
+`l_size 0`
+`type 1`
+
+
+`name scSign`
+`offset 1c80000`
+`length 7`
+`l_size 0`
+`type 1`
+
+
+`name empty.img`
+`offset 1d00000`
+`length 4000`
+`l_size 0`
+`type 1`
+
+
+`name empty.img`
+`offset 1dc0000`
+`length 4000`
+`l_size 0`
+`type 1`
+
+
+`name empty.img`
+`offset 1ec0000`
+`length 4000`
+`l_size 0`
+`type 1`
+
+`this_end 80000 , next_start 80000`
+`this_end 176c000 , next_start 1b40000`
+`this_end 1b5c000 , next_start 1b80000`
+`this_end 1b9c000 , next_start 1bc0000`
+`this_end 1be0000 , next_start 1c00000`
+`this_end 1c1c000 , next_start 1c40000`
+`this_end 1c58000 , next_start 1c80000`
+`this_end 1c80007 , next_start 1d00000`
+`this_end 1d04000 , next_start 1dc0000`
+`this_end 1dc4000 , next_start 1ec0000`
+`this_end 1ec4000 , next_start 1f00000`
+`Pasre Par Info Done!`
+`LocateFile:dgnd3700v2_boot.bin`
+`LocateFile:rootfs.img`
+`LocateFile:langpkg_DEU.img`
+`LocateFile:langpkg_PTB.img`
+`LocateFile:langpkg_RUS.img`
+`LocateFile:langpkg_CHS.img`
+`LocateFile:langpkg_ENU.img`
+`LocateFile:scSign`
+`LocateFile:empty.img`
+`LocateFile:empty.img`
+`LocateFile:empty.img`
+
+
+
 ### Odd behaviours
 * A lot of the filesystem is write only by default. Attempting to open or write to files in that FS is obviously daft. More importantly, doing this seems to result in odd behaviour of the programme or script which attempts to do this. Like dying with no trace.
 * The /usr/sbin/login code (within busybox) is altered to read the plaintext /etc/htpasswd to provide username and password lists. One might feel that, whilst this makes is simple to have the same single user for both the web pages and the telnet login, this is a bit unusual.

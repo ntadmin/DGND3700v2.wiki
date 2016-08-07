@@ -23,6 +23,6 @@ This is quite possible DGND3700v2 specific, it is very probably Netgear specific
 5. Get an image for flashing ready. We'll call in `DGND3700v2.img`
 6. In rapid succession, turn on the router and issue the following command, with `net1` and the image file changed to match yours:
 
-    nmrpflash -i net1 -f DGND3700v2.img -a 192.168.1.
+`nmrpflash -i net1 -f DGND3700v2.img -a 192.168.1.`
 
 That's the theory. In practice it starts the tftp and then stalls. But it should be possible to make this work, I've noted an issue about this [here](https://github.com/jclehner/nmrpflash/issues/2).

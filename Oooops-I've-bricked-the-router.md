@@ -14,7 +14,6 @@ All being well, a very simple web page will come up inviting you to choose a fir
 This is quite possible DGND3700v2 specific, it is very probably Netgear specific. Please don't contact me asking how to do this on other routers. I don't know.
 
 ## OK, that didn't work, try this
-### This method isn't yet fully proven, but I've got very close using this method, so perhaps, as you read it, you will work out how to complete the method.
 
 I did this from Windows 10. Things you need:
 
@@ -28,22 +27,17 @@ Make a cup of tea, and steady your nerves. Here goes:
 
 1. Turn off the router.
 2. Tell your machine to associate the MAC address of the router with the IP address you want to give it for this operation. On windows, with administrator privileges, the command I used was:
-
     `netsh interface ip add neighbors Ethernet 192.168.1.1 9c-d3-6d-0b-3c-26`
-
 3. Connect the WAN ethernet socket to your device, or ethernet 4. But not, in my experience, ethernet 1.
 4. Find out the name of the interface on the rescue machine you are using by calling `nmrpflash -L`. On my machine it was `net1`, so I'll use that for the example later.
 6. In rapid succession, issue the following command, with `net1` and the image file changed to match yours, and then turn on the router:
-
-`nmrpflash -i net1 -f DGND3700v2.img -a 192.168.100.`
-
+    `nmrpflash -i net1 -f DGND3700v2.img -a 192.168.100.`
 7. Now, in theory that should work. However, (see [here](https://github.com/jclehner/nmrpflash/issues/2), it doesn't quite close the deal. Leave it running but stalled.
 8. Actually make the tftp send:
-
-`tftp -i 192.168.1.100 PUT DGND3700v2.img`
-
+    `tftp -i 192.168.1.100 PUT DGND3700v2.img`
 9. When it tells you that it has completed, stop the nmrpflash process.
-10. Wait.
+10. Remove the static MAC to IP link that we set up earlier
+    `arp -d 192.168.1.100`
 11. Wait.
 12. Your cup of tea needs drinking.
 13. Wait. The orange light should start flashing at some point. This may mean something, but the general consensus is that it may not. (See [here](http://www.stevejenkins.com/blog/2014/01/how-to-unbrick-a-netgear-wndr3400-n600-router-after-a-bad-dd-wrt-flash/)).
@@ -53,3 +47,5 @@ Make a cup of tea, and steady your nerves. Here goes:
 27. Seriously, 10 minutes. And then some.
 100. Power cycle the router.
 101. Bob may, or may not, be the husband of your mother's sister.
+
+Now, it may be that a lot of settings were reset as you sought to bring the router back to life, so it will, quite possibly, be back at 192.168.0.1 ...

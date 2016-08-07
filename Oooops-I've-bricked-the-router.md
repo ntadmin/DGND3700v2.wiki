@@ -15,4 +15,4 @@ This is quite possible DGND3700v2 specific, it is very probably Netgear specific
 
 ## OK, that didn't work, try this
 
-Use the app and follow the instructions [here](https://github.com/jclehner/nmrpflash)
+Use the app and follow the instructions [here](https://github.com/jclehner/nmrpflash). Don't ignore the note about WinPcap if you are trying to orchestrate the recovery from a Windows PC.

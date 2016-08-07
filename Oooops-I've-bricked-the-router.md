@@ -15,4 +15,14 @@ This is quite possible DGND3700v2 specific, it is very probably Netgear specific
 
 ## OK, that didn't work, try this
 
-Use the app and follow the instructions [here](https://github.com/jclehner/nmrpflash). Don't ignore the note about WinPcap if you are trying to orchestrate the recovery from a Windows PC.
+1. Get nmrpflash ready to run on your machine. To do this, follow the instructions [here](https://github.com/jclehner/nmrpflash). Don't ignore the note about WinPcap if you are trying to orchestrate the recovery from a Windows PC.
+2. Make sure that the machine you are using to send the image file is on 192.168.1.X IP block and isn't 192.168.1.1 or 192.168.1.100.
+2. Turn off the router.
+3. Connect the WAN ethernet socket to your device. Yes, the WAN socket, not the the other 4 which you normally connect to.
+4. Find out the name of the interface on the rescue machine you are using by calling `nmrpflash -L`. ON may machine it was net1, so I'll use that for the example later.
+5. Get an image for flashing ready. We'll call in `DGND3700v2.img`
+6. In rapid succession, turn on the router and issue the following command, with `net1` and the image file changed to match yours:
+
+    nmrpflash -i net1 -f DGND3700v2.img -a 192.168.1.
+
+That's the theory. In practice it starts the tftp and then stalls. But it should be possible to make this work, I've noted an issue about this [here](https://github.com/jclehner/nmrpflash/issues/2).

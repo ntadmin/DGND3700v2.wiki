@@ -14,15 +14,42 @@ All being well, a very simple web page will come up inviting you to choose a fir
 This is quite possible DGND3700v2 specific, it is very probably Netgear specific. Please don't contact me asking how to do this on other routers. I don't know.
 
 ## OK, that didn't work, try this
+### This method isn't yet fully proven, but I've got very close using this method, so perhaps, as you read it, you will work out how to complete the method.
 
-1. Get nmrpflash ready to run on your machine. To do this, follow the instructions [here](https://github.com/jclehner/nmrpflash). Don't ignore the note about WinPcap if you are trying to orchestrate the recovery from a Windows PC.
-2. Make sure that the machine you are using to send the image file is on 192.168.1.X IP block and isn't 192.168.1.1 or 192.168.1.100.
-2. Turn off the router.
-3. Connect the WAN ethernet socket to your device. Yes, the WAN socket, not the the other 4 which you normally connect to.
-4. Find out the name of the interface on the rescue machine you are using by calling `nmrpflash -L`. ON may machine it was net1, so I'll use that for the example later.
-5. Get an image for flashing ready. We'll call in `DGND3700v2.img`
-6. In rapid succession, turn on the router and issue the following command, with `net1` and the image file changed to match yours:
+I did this from Windows 10. Things you need:
 
-`nmrpflash -i net1 -f DGND3700v2.img -a 192.168.1.`
+1. tftp ready to run on your machine (seems to be built in to my Windows 10, YMMV)
+2. nmrpflash ready to run on your machine. To do this, follow the instructions [here](https://github.com/jclehner/nmrpflash). Don't ignore the note about WinPcap if you are trying to orchestrate the recovery from a Windows PC.
+3. An image file that is known to work. Perhaps wise to switch back to an official Netgear one at this stage.
 
-That's the theory. In practice it starts the tftp and then stalls. But it should be possible to make this work, I've noted an issue about this [here](https://github.com/jclehner/nmrpflash/issues/2).
+For this we will be giving the router a temporary IP of 192.168.1.100. So if you see that IP address, remember to change it for whatever you are using for it for this process. (This address doesn't stick around afterwards, so just pick one on the same network that you know is unused. I used 192.168.1.100 because it is listed as an IP for the machine very early in the boot sequence, before it switches to 192.168.0.1, which itself is used (see above) before it switches to the one you set for it when you configured it ages ago, some time before you bricked it.)
+
+Make a cup of tea, and steady your nerves. Here goes:
+
+1. Turn off the router.
+2. Tell your machine to associate the MAC address of the router with the IP address you want to give it for this operation. On windows, with administrator privileges, the command I used was:
+
+    `netsh interface ip add neighbors Ethernet 192.168.1.1 9c-d3-6d-0b-3c-26`
+
+3. Connect the WAN ethernet socket to your device, or ethernet 4. But not, in my experience, ethernet 1.
+4. Find out the name of the interface on the rescue machine you are using by calling `nmrpflash -L`. On my machine it was `net1`, so I'll use that for the example later.
+6. In rapid succession, issue the following command, with `net1` and the image file changed to match yours, and then turn on the router:
+
+`nmrpflash -i net1 -f DGND3700v2.img -a 192.168.100.`
+
+7. Now, in theory that should work. However, (see [here](https://github.com/jclehner/nmrpflash/issues/2), it doesn't quite close the deal. Leave it running but stalled.
+8. Actually make the tftp send:
+
+`tftp -i 192.168.1.100 PUT DGND3700v2.img`
+
+9. When it tells you that it has completed, stop the nmrpflash process.
+10. Wait.
+11. Wait.
+12. Your cup of tea needs drinking.
+13. Wait. The orange light should start flashing at some point. This may mean something, but the general consensus is that it may not. (See [here](http://www.stevejenkins.com/blog/2014/01/how-to-unbrick-a-netgear-wndr3400-n600-router-after-a-bad-dd-wrt-flash/)).
+14. Please don't give in to temptation and turn the router off.
+15. Wait.
+16. And then some.
+27. Seriously, 10 minutes. And then some.
+100. Power cycle the router.
+101. Bob may, or may not, be the husband of your mother's sister.

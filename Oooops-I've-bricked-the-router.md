@@ -28,7 +28,7 @@ Make a cup of tea, and steady your nerves. Here goes:
 
 1. Turn off the router.
 2. Tell your machine to associate the MAC address of the router with the IP address you want to give it for this operation. On windows, with administrator privileges, the command I used was:
-    `netsh interface ip add neighbors Ethernet 192.168.1.100 9c-d3-6d-0b-3c-26`
+    `netsh interface ip add neighbors Ethernet 192.168.1.100 9c-d3-6d-0b-3c-26` - for this command to work you may need to clear the arp cache: `netsh interface ip delete arpcache`
 3. Connect the WAN ethernet socket to your device, or ethernet 4. But not, in my experience, ethernet 1.
 4. Find out the name of the interface on the rescue machine you are using by calling `nmrpflash -L`. On my machine it was `net1`, so I'll use that for the example in the next step.
 6. In rapid succession, issue the following command, with `net1` and the image file changed to match yours, and then turn on the router:

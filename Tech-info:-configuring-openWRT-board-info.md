@@ -20,7 +20,7 @@ Addition to `build_dir/target-mips_mips32_musl-1.1.14/linux-brcm63xx_generic/lin
         }
     };
 
-    static struct board_ingo __initdata board_DGND3700v2 = {
+    static struct board_info __initdata board_DGND3700v2 = {
         .name                           = "DGND3700v2",
         .expected_cpu_id                = 0x6362,
 

@@ -1,5 +1,7 @@
 Sometimes a perfectly normal firmware upgrade bricks the router. The upgrade doesn't complete and when you power cycle the machine it just turns the red light on, and nothing else happens. For all of the following options, please use your discretion and, _**entirely at your risk**_.
 
+All of this information is quite possibly DGND3700v2 specific, it is very probably Netgear specific. Please don't contact me asking how to do this on other routers. I don't know.
+
 ## Standard first method to try
 With thanks to [mvmhk](http://forums.whirlpool.net.au/user/124725) [on the whirlpool.net.au forum](http://forums.whirlpool.net.au/archive/2300410):
 
@@ -11,8 +13,6 @@ With thanks to [mvmhk](http://forums.whirlpool.net.au/user/124725) [on the whirl
 6. Start a browser and point it to 192.168.0.1
 
 All being well, a very simple web page will come up inviting you to choose a firmware file and upload it. Follow the instructions on the page. When it comes back up, expect it to have the IP it had before it was bricked, which is probably not on 192.168.0.X, so you will probably need to reconfigure the ethernet port to check it's there and running. 
-
-This is quite possible DGND3700v2 specific, it is very probably Netgear specific. Please don't contact me asking how to do this on other routers. I don't know.
 
 ## OK, that didn't work, try this
 

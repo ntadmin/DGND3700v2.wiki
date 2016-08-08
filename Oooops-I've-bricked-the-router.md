@@ -30,10 +30,10 @@ Make a cup of tea, and steady your nerves. Here goes:
 2. Tell your machine to associate the MAC address of the router with the IP address you want to give it for this operation. On windows, with administrator privileges, the command I used was:
     `netsh interface ip add neighbors Ethernet 192.168.1.1 9c-d3-6d-0b-3c-26`
 3. Connect the WAN ethernet socket to your device, or ethernet 4. But not, in my experience, ethernet 1.
-4. Find out the name of the interface on the rescue machine you are using by calling `nmrpflash -L`. On my machine it was `net1`, so I'll use that for the example later.
+4. Find out the name of the interface on the rescue machine you are using by calling `nmrpflash -L`. On my machine it was `net1`, so I'll use that for the example in the next step.
 6. In rapid succession, issue the following command, with `net1` and the image file changed to match yours, and then turn on the router:
     `nmrpflash -i net1 -f DGND3700v2.img -a 192.168.100.`
-7. Now, in theory that should work. However, (see [here](https://github.com/jclehner/nmrpflash/issues/2), it doesn't quite close the deal. Leave it running but stalled.
+7. Now, in theory that should work. However, (see [here](https://github.com/jclehner/nmrpflash/issues/2)), it doesn't quite close the deal. Leave it running but stalled.
 8. Actually make the tftp send:
     `tftp -i 192.168.1.100 PUT DGND3700v2.img`
 9. When it tells you that it has completed, stop the nmrpflash process.

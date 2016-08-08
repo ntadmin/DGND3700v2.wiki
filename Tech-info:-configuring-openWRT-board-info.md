@@ -49,4 +49,4 @@ Addition to `build_dir/target-mips_mips32_musl-1.1.14/linux-brcm63xx_generic/lin
 
     };
 
-
+And add `board_DGND3700v2` to `bcm963xx_boards` and `bcm963xx_boards_dt[]`.

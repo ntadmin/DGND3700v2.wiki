@@ -13,6 +13,7 @@ Feature set in this section with respect to the Netgear firmware.
 # Roadmap
 * Other packages replaced by most recent versions
 * Enough use to call it stable
+* Replace utelnetd with the busybox version. Although more RAM to run, less in the overall package and it is only there for legacy purposes, and will probably never be activated.
 * I would like to move busybox to the latest version. But see the notes on that issue.
 
 

@@ -2,4 +2,4 @@ A key component in upgrading the Netgear firmware is `flash_eraseall`. The syste
 
 A solution to this is to compile a very minimal version of the Busybox shipped with the firmware (the source from Netgear) with only `flash_eraseall` enabled and to rename the execuatable flash_eraseall.
 
-A better solution might be to configure a recent busybox to include flash_eraseall and force it to act like the Netgear version.
+A better solution might be to configure the main busybox to include flash_eraseall and force it to act like the Netgear version. However, the Busybox flash_eraseall is lacking some of the options from the Netgear version, so this would be non-trivial. 

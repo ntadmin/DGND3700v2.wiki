@@ -1,7 +1,7 @@
 # Latest release
 Feature set in this section with respect to the Netgear firmware.
 
-## Beta NEWT16B6 ([here](https://github.com/ntadmin/DGND3700v2/releases/tag/NEWT16B6))
+## Beta NEWT16B7 ([here](https://github.com/ntadmin/DGND3700v2/releases/tag/NEWT16B7))
 * DNS, DHCP running (including address reservation)
 * ADSL configurable and starting first time
 * DDNS working with DNS-O-Matic
@@ -10,6 +10,7 @@ Feature set in this section with respect to the Netgear firmware.
 * ssh access to the router (no need to enable telnet)
 * Busybox upgraded to version 1.24.2 (about 8 years of updates)
 * utelentd replaced with busybox telnetd
+* /usr/sbin/arp available from the command line (step towards WOL)
 
 # Roadmap
 * Other packages replaced by most recent versions
@@ -19,6 +20,15 @@ However, as per the overall plan, if we can switch to getting openWRT working on
 
 # History ([here](https://github.com/ntadmin/DGND3700v2/releases))
 This section for those who like to know how things were added etc, really only academic interest
+
+## Beta NEWTB7
+* /usr/sbin/arp added
+* adblocking httpd server much more stable.
+
+## Beta NEWT16B6
+* Adblocking "allow list" added
+* Busybox upgraded to version 1.24.2 (about 8 years of updates)
+* utelentd replaced with busybox telnetd
 
 ## Beta NEWT16B4 (Not available because it had a major upgrade issue)
 * Busybox updates

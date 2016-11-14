@@ -10,6 +10,7 @@ Feature set in this section with respect to the Netgear firmware.
 * ssh access to the router (no need to enable telnet)
 * Busybox upgraded to version 1.24.2 (about 8 years of updates)
 * utelentd replaced with busybox telnetd
+* mount_writable command to remount the file system so it can be written to
 * /usr/sbin/arp available from the command line (step towards WOL)
 
 # Roadmap
@@ -43,6 +44,7 @@ This section for those who like to know how things were added etc, really only a
 * Adblocking
 * Port forwarding now allows port change as part of the forward
 * DHCP address reservation now working
+* mount_writable command to remount the file system so it can be written to
 
 ## Beta NEWT16B
 * DNS, DHCP running

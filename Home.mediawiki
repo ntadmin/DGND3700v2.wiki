@@ -5,4 +5,4 @@ Welcome to the DGND3700v2 wiki!
 * [[Release Plans]]
 * [[Tech info on the DG3700v2]]
 * [[Version Numbering]]
-* [[Oooops I've bricked the router]]
+* [[FAQ: Oooops I've bricked the router]]

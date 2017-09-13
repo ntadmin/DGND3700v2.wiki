@@ -26,7 +26,7 @@ NEWT16B7 plus
 
 However, as per the overall plan, if we can switch to getting openWRT working on it, we will do!
 
-# History ([here](https://github.com/ntadmin/DGND3700v2/releases))
+# History
 This section for those who like to know how things were added etc, really only academic interest
 
 ## Beta NEWTB7

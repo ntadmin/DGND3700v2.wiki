@@ -1,7 +1,7 @@
 # Latest release
 Feature set in this section with respect to the Netgear firmware.
 
-## Alpha 17A2 (here](https://github.com/ntadmin/DGND3700v2/releases/tag/NEWT17A2))
+## Alpha 17A2 ([here](https://github.com/ntadmin/DGND3700v2/releases/tag/NEWT17A2))
 NEWT16B7 plus
 * Wake on LAN from outside added to the system
 * Busybox upgraded to 1.27.2

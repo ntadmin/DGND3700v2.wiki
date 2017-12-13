@@ -1,5 +1,7 @@
 Welcome to the DGND3700v2 wiki!
 
+I am no longer using this router as a router - it has been downgraded to a wifi base following a change of ISP. I leave this project here for all to use, enjoy, and even improve. If someone wants to take it further, please let me know! Meanwhile, all the information and downloads can be accessed from these links:
+
 * [[Project Overview]]
 * [[Ready to install versions]]
 * [[Release Plans]]

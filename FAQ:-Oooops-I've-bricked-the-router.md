@@ -6,7 +6,7 @@ All of this information is quite possibly DGND3700v2 specific, it is very probab
 With thanks to [mvmhk](http://forums.whirlpool.net.au/user/124725) [on the whirlpool.net.au forum](http://forums.whirlpool.net.au/archive/2300410):
 
 1. Get a PC with an ethernet connection.
-2. Put a copy of the router the firmware you know works on that PC.
+2. Get a copy of the router firmware you know works, and put it on that PC.
 3. Stop every connection that PC has to any netwrok.
 4. Configure the PC to set the ethernet connection to have IP 192.168.0.10 and netmask 255.255.255.0
 5. Connect the PC, by cable, to the DGND3700v2 (LAN ports)
